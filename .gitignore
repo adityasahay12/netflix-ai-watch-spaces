@@ -1,0 +1,37 @@
+HELP.md
+target/
+.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+# IDE files
+.vscode/
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+application-local.properties
+
+# Temporary files and logs
+*.log
+hs_err_pid*
+startup-error.txt
+startup-log.txt
+classpath.txt
+
+# Temporary password utilities
+PasswordCheck.java
+PasswordCheck.class
+PasswordHash.java
+PasswordHash.class
+ViewerPasswordReset*.java
+ViewerPasswordReset*.class
+
+# Compiled Java files
+*.class
